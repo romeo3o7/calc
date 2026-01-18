@@ -8,7 +8,7 @@ while (true) {
 System.out.println("Enter the opreator(-,+,x,/)");
 op = input.next().charAt(0);
 if (op == '/' || op == 'x' || op == '-' || op == '+' || op == '*') return op;
-else System.out.println("Please try again, Availabe options (-,+,x,/)");
+else System.out.println("Please try again");
 }
 }
 
@@ -40,10 +40,8 @@ while(true) {
 System.out.println("\nDo you Wish to Do another Calculation?");
 System.out.println("enter 1 for Yes");
 System.out.println("enter 0 for No");
-int res = input.nextInt();
-if (res == 1) return true;
-else if (res == 0) return false;
-else continue;
+if (input.nextInt() == 1) return true;
+else if (input.nextInt() == 0) return false;
 }
 }
 
@@ -62,3 +60,4 @@ option = option();
 
 
 }
+
